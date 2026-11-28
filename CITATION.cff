@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you cite or build upon this architecture whitepaper, please use the preferred citation metadata below."
+title: "EduContext Whitepaper Repository"
+authors:
+  - family-names: "Hou"
+    given-names: "Xiaoming"
+    orcid: "https://orcid.org/0009-0000-6296-177X"
+    email: "hoximi@gmail.com"
+    affiliation: "Independent Researcher"
+version: "1.0.0"
+doi: "10.5281/zenodo.24615679"
+url: "https://doi.org/10.5281/zenodo.24615679"
+license: "CC-BY-4.0"
+keywords:
+  - "Persistent Learner Context"
+  - "Open Learner Models"
+  - "AI in Education"
+  - "Educational Unbundling"
+  - "Dual-Speed Curriculum Iteration"
+  - "Portable Learning Records"
+abstract: "An end-to-end architecture and institutional whitepaper proposing persistent, governed learner context—anchored from early-grade cold starts—as the foundation for swappable AI instructional agents, dual-speed curriculum iteration, and strongly regulated educational decoupling."
+preferred-citation:
+  type: report
+  title: "Continuous Learners, Reconfigurable Institutions: An Architecture Whitepaper for Persistent Learner Context and Iterable AI-Era Education"
+  authors:
+    - family-names: "Hou"
+      given-names: "Xiaoming"
+      orcid: "https://orcid.org/0009-0000-6296-177X"
+      email: "hoximi@gmail.com"
+      affiliation: "Independent Researcher"
+  publisher:
+    name: "Zenodo"
+  year: 2026
+  month: 11
+  version: "1.0"
+  doi: "10.5281/zenodo.24615679"
+  url: "https://doi.org/10.5281/zenodo.24615679"
